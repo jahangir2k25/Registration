@@ -3,9 +3,9 @@ const { registration, login, logout, profile } = require('../controllers/auth.co
 const router = express.Router();
 
 router.post('/register', registration);
+router.get('/profile', profile)
 router.post('/login', login);
 router.post('/logout', logout);
-router.get('/profile', profile)
 
 
 
